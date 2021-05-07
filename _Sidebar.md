@@ -1,0 +1,1 @@
+_JavaEZ_ is a library to help newcomers learn or just for the quality of life. This wiki explains everything about how to install and use _JavaEZ_ to your liking.
