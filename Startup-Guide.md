@@ -1,7 +1,13 @@
 # JavaEZ startup guide
 To start out, let's discuss how you will get this library on your IDE. Go to the part where your dependency manager is and follow the instructions.
 ## Maven
-Maven repo coming soon
+To use this project with Maven, please paste this code into your dependencies section.  
+`<dependency>`\
+`   <groupId>io.github.redstoneboy0509</groupId>`\
+`   <artifactId>JavaEZ</artifactId>`\
+`   <version>1.0</version>`\
+`</dependency>`\
+After placing this in, Maven will do the rest!
 ## Gradle
 Gradle support coming soon
 ## None
