@@ -9,7 +9,11 @@ To use this project with Maven, please paste this code into your dependencies se
 `</dependency>`\
 After placing this in, Maven will do the rest!
 ## Gradle
-Gradle support coming soon
+For Gradle projects, first make sure that\
+`mavenCentral()`\
+is in your repositories section. After that, put\
+`implementation('io.github.redstoneboy0509:JavaEZ:1.0')`\
+in your dependencies section. Now just let Gradle do the work for you!
 ## None
 If you have no dependency manager, you will need to download a JAR from our _[releases](https://github.com/RedstoneBoy0509/JavaEZ/releases)_ and add it to your Java classpath. Just download the jar of the version and follow instructions that fit your IDE to put it in the classpath. Once this is done, you can continue!
 ## What's next?
