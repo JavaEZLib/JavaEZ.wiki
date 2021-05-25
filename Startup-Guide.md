@@ -6,7 +6,7 @@ To use this project with Maven, please paste this code into your dependencies se
 <dependency>
    <groupId>io.github.redstoneboy0509</groupId>
    <artifactId>JavaEZ</artifactId>
-   <version>1.1</version>
+   <version>1.2</version>
 </dependency>
 ```
 After placing this in, Maven will do the rest!
