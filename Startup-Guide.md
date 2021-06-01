@@ -4,9 +4,9 @@ To start out, let's discuss how you will get this library on your IDE. Go to the
 To use this project with Maven, please paste this code into your dependencies section.  
 ```XML
 <dependency>
-   <groupId>io.github.redstoneboy0509</groupId>
+   <groupId>io.github.javaezlib</groupId>
    <artifactId>JavaEZ</artifactId>
-   <version>1.2</version>
+   <version>1.3</version>
 </dependency>
 ```
 After placing this in, Maven will do the rest!
@@ -17,7 +17,7 @@ mavenCentral()
 ```
 is in your repositories section. After that, put
 ```Gradle
-implementation('io.github.redstoneboy0509:JavaEZ:1.1')
+implementation('io.github.javaezlib:JavaEZ:1.3')
 ```
 in your dependencies section. Now just let Gradle do the work for you!
 ## None
