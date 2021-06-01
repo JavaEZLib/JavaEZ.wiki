@@ -1,9 +1,9 @@
 # Starting Out with _JavaEZ_
-_This is assuming that you have JavaEZ installed in some way. If not, follow the [Startup Guide](https://github.com/RedstoneBoy0509/JavaEZ/wiki/Startup-Guide)_
+_This is assuming that you have JavaEZ installed in some way. If not, follow the [Startup Guide](https://github.com/JavaEZLib/JavaEZ/wiki/Startup-Guide)_
 ### The Core Extension
 Let's start by importing the Core extension. Paste this code into the top of your file.
 ```Java
-import static io.github.redstoneboy0509.javaez.extensions.Core.*;
+import static io.github.javaezlib.javaez.extensions.Core.*;
 ```
 Now, move on to the next step.
 ### Hello World!
