@@ -6,7 +6,7 @@ To use this project with Maven, please paste this code into your dependencies se
 <dependency>
    <groupId>io.github.javaezlib</groupId>
    <artifactId>JavaEZ</artifactId>
-   <version>1.3</version>
+   <version>1.4</version>
 </dependency>
 ```
 After placing this in, Maven will do the rest!
@@ -17,7 +17,7 @@ mavenCentral()
 ```
 is in your repositories section. After that, put
 ```Gradle
-implementation('io.github.javaezlib:JavaEZ:1.3')
+implementation('io.github.javaezlib:JavaEZ:1.4')
 ```
 in your dependencies section. Now just let Gradle do the work for you!
 ## None
