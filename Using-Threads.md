@@ -5,13 +5,13 @@ import static io.github.javaezlib.javaez.extensions.Threads.*;
 ```
 # Example without threads
 ```java
-while(true) {}
+forever();
 say("Hello");
 ```
 You will see that it never says "Hello" because it is stuck in a loop. Now, let's try it with threads.
 # Example with threads
 ```java
-runParallel(() -> while(true) {});
+runParallel(() -> forever());
 say("Hello");
 ```
 Now, it says "Hello", because the while loop is running somewhere else.
